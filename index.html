@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emajiteni Braai | Braai by Bara · Philippi, Cape Town</title>
+<meta name="description" content="Emajiteni Braai: ribs, wings, wraps, burgers, pizza and more, flame-grilled in Philippi, Cape Town. Order online via WhatsApp 081 717 5736.">
+<link rel="icon" href="images/logo-badge.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--fire:#ff5a1f;--sun:#ffc21a;--ink:#0e0e0e;--ink2:#181818;--cream:#fff6ea}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,Arial,sans-serif;background:var(--ink);color:var(--cream);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.bn{font-family:'Bebas Neue',Impact,sans-serif;letter-spacing:2px;font-weight:400}
+nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:8px 5vw;background:#0e0e0ee6;backdrop-filter:blur(14px);border-bottom:1px solid #ff5a1f44}
+nav img{height:48px}
+nav ul{display:flex;gap:26px;list-style:none;font-size:11px;letter-spacing:3px;font-weight:700}
+nav ul a:hover{color:var(--sun)}
+.btn{display:inline-block;padding:15px 30px;border-radius:6px;font-size:12px;letter-spacing:3px;font-weight:800;transition:.3s;cursor:pointer;border:0}
+.b1{background:linear-gradient(135deg,var(--sun),var(--fire));color:#1a0d00;box-shadow:0 12px 30px #ff5a1f55}
+.b1:hover{transform:translateY(-3px);box-shadow:0 18px 36px #ff5a1f88}
+.b2{border:2px solid var(--cream);color:var(--cream);background:none}.b2:hover{background:var(--cream);color:var(--ink)}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+/* HERO */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;padding:110px 5vw 60px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 40%,#ff5a1f44,transparent 55%),radial-gradient(ellipse at 0% 100%,#ffc21a22,transparent 50%),var(--ink)}
+.hero>*{position:relative;z-index:2}
+.ember{position:absolute;bottom:-20px;width:6px;height:6px;border-radius:50%;background:var(--sun);box-shadow:0 0 12px var(--fire);opacity:0;animation:rise linear infinite;z-index:1}
+@keyframes rise{0%{transform:translateY(0) translateX(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-105vh) translateX(40px);opacity:0}}
+.tag{display:inline-block;background:var(--fire);color:#fff;padding:7px 16px;font-size:11px;letter-spacing:4px;font-weight:800;border-radius:4px;margin-bottom:18px;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(64px,10vw,150px);line-height:.88}
+.hero h1 span{color:var(--sun);display:block}
+.hero p{max-width:470px;margin:22px 0 32px;line-height:1.9;color:#ddd0c0}
+.stage{perspective:1400px;height:560px}
+.stack{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .2s ease-out}
+.ph{position:absolute;border-radius:16px;overflow:hidden;box-shadow:0 40px 70px #000d,0 0 0 5px var(--sun);background:#222}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.a{width:300px;height:400px;left:2%;top:70px;transform:translateZ(40px) rotateY(18deg) rotateZ(-5deg);animation:fl 7s ease-in-out infinite}
+.ph.b{width:260px;height:340px;right:0;top:0;transform:translateZ(130px) rotateY(-16deg) rotateZ(5deg);animation:fl 8s ease-in-out -2s infinite}
+.ph.c{width:250px;height:230px;left:34%;bottom:0;transform:translateZ(210px) rotateY(-6deg) rotateZ(2deg);animation:fl 6s ease-in-out -4s infinite}
+@keyframes fl{50%{margin-top:-18px}}
+.strip{background:linear-gradient(90deg,var(--fire),var(--sun));color:#1a0d00;padding:16px 5vw;text-align:center;font-weight:800;letter-spacing:2px;font-size:13px}
+/* SECTIONS */
+section{padding:100px 5vw}
+.h{text-align:center;margin-bottom:50px}
+.h small{font-size:11px;letter-spacing:6px;color:var(--fire);font-weight:800}
+.h h2{font-size:clamp(46px,7vw,92px);margin-top:4px;line-height:1}
+.h h2 span{color:var(--sun)}
+.h p{max-width:540px;margin:10px auto 0;color:#b9a994;line-height:1.8}
+/* MENU */
+.tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:34px}
+.tabs button{background:none;border:2px solid #ffffff30;color:var(--cream);padding:11px 22px;border-radius:30px;font:800 12px Montserrat;letter-spacing:3px;cursor:pointer;transition:.3s}
+.tabs button.on,.tabs button:hover{background:var(--fire);border-color:var(--fire)}
+.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px;max-width:1150px;margin:auto;perspective:1200px}
+.mc{background:linear-gradient(160deg,#242424,#141414);border:1px solid #ff5a1f33;border-radius:14px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;box-shadow:0 24px 44px #000a;transition:transform .2s ease-out,border-color .3s;transform-style:preserve-3d}
+.mc:hover{border-color:var(--sun)}
+.mc h4{font-size:15px;line-height:1.5;letter-spacing:.5px;transform:translateZ(24px);text-transform:uppercase}
+.mc div{display:flex;justify-content:space-between;align-items:center;transform:translateZ(40px)}
+.mc b{font-family:'Bebas Neue';font-size:38px;color:var(--sun);letter-spacing:1px}
+.mc a{background:var(--fire);font-size:10px;letter-spacing:2px;font-weight:800;padding:10px 14px;border-radius:5px}
+.mc a:hover{background:var(--sun);color:#111}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;max-width:1050px;margin:auto}
+.st{background:#ffffff08;border:1px solid #ffffff18;border-radius:14px;padding:30px;text-align:center;transition:.3s}
+.st:hover{transform:translateY(-8px);border-color:var(--fire)}
+.st b{font-family:'Bebas Neue';font-size:64px;color:var(--fire);display:block;line-height:1}
+.st p{color:#d6c8b6;line-height:1.7;margin-top:8px;font-size:14px}
+/* RING */
+.rw{perspective:1700px;height:500px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ring{position:relative;width:220px;height:300px;transform-style:preserve-3d;animation:rot 50s linear infinite}
+.rw:hover .ring{animation-play-state:paused}
+@keyframes rot{to{transform:rotateY(360deg)}}
+.ring figure{position:absolute;inset:0;border-radius:12px;overflow:hidden;box-shadow:0 0 0 4px var(--sun),0 30px 50px #000c}
+.ring img{width:100%;height:100%;object-fit:cover}
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center;max-width:1100px;margin:auto}
+.tilt{perspective:1200px}.tilt img{width:100%;border-radius:16px;box-shadow:0 40px 80px #000d;transition:transform .2s ease-out}
+.split p{line-height:2;color:#d6c8b6;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;max-width:1100px;margin:auto}
+.c{background:linear-gradient(160deg,#242424,#141414);border:1px solid #ff5a1f33;border-radius:14px;padding:30px;text-align:center}
+.c em{font-style:normal;font-size:32px;display:block;margin-bottom:10px}.c small{font-size:10px;letter-spacing:4px;color:var(--fire);font-weight:800}.c p{margin-top:10px;line-height:1.7;word-break:break-word}
+footer{text-align:center;padding:44px 5vw;font-size:11px;letter-spacing:3px;color:#7a6f63;border-top:1px solid #ffffff12}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:27px;box-shadow:0 10px 25px #000a}
+.rv{opacity:0;transform:translateY(40px);transition:1s}.rv.s{opacity:1;transform:none}
+@media(max-width:860px){nav ul{display:none}.hero,.split{grid-template-columns:1fr}.stage{height:460px;transform:scale(.78);margin-top:-30px}.rw{height:400px}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#home"><img src="images/logo.png" alt="Emajiteni Braai"></a>
+  <ul><li><a href="#menu">MENU</a></li><li><a href="#order">HOW TO ORDER</a></li><li><a href="#gallery">GALLERY</a></li><li><a href="#contact">CONTACT</a></li></ul>
+  <a class="btn b1" href="https://wa.me/27817175736?text=Hi%20Emajiteni%20Braai%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">ORDER NOW</a>
+</nav>
+
+<header class="hero" id="home">
+  <div>
+    <span class="tag">BRAAI BY BARA</span>
+    <h1>Flame-<br>grilled<span>to order.</span></h1>
+    <p>Sticky ribs, juicy chops, crispy wings, loaded wraps and smashed burgers, braaied fresh in Philippi, Cape Town. Order online and collect it hot.</p>
+    <div class="row"><a class="btn b1" href="#menu">VIEW MENU</a><a class="btn b2" href="tel:+27817175736">CALL 081 717 5736</a></div>
+  </div>
+  <div class="stage" id="stage"><div class="stack" id="stack">
+    <div class="ph a"><img src="images/ribs-closeup.jpg" alt="Sticky BBQ ribs"></div>
+    <div class="ph b"><img src="images/platter.jpg" alt="Braai platter with sausage and wraps"></div>
+    <div class="ph c"><img src="images/wraps-wings.jpg" alt="Wraps and wings"></div>
+  </div></div>
+</header>
+<div class="strip">ORDER 1 HOUR BEFORE · EFT ONLY · SEND PROOF OF PAYMENT TO SECURE YOUR ORDER</div>
+
+<section id="menu">
+  <div class="h"><small>FRESH OFF THE FIRE</small><h2>Online <span>Braai Menu</span></h2><p>Tap a category, then hit ORDER to send your pick straight to us on WhatsApp.</p></div>
+  <div class="tabs" id="tabs"></div>
+  <div class="mg" id="mg"></div>
+</section>
+
+<section id="order" style="background:linear-gradient(#0e0e0e,#1a1109,#0e0e0e)">
+  <div class="h"><small>SIMPLE &amp; FAST</small><h2>How to <span>Order</span></h2></div>
+  <div class="how rv">
+    <div class="st"><b>1</b><h3>Pick your meal</h3><p>Choose from ribs, chops, wings, wraps, burgers, pizza and more.</p></div>
+    <div class="st"><b>2</b><h3>Order 1 hour before</h3><p>Message us on WhatsApp at least one hour before you want your food.</p></div>
+    <div class="st"><b>3</b><h3>Pay by EFT</h3><p>Only EFT payments are allowed. We’ll send you the payment details.</p></div>
+    <div class="st"><b>4</b><h3>Send proof</h3><p>Send your proof of payment to secure your order. Then enjoy!</p></div>
+  </div>
+</section>
+
+<section id="gallery" style="background:radial-gradient(ellipse at center,#4a1d0b,var(--ink) 70%)">
+  <div class="h"><small>TASTE IT WITH YOUR EYES</small><h2>The <span>Gallery</span></h2><p>Hover to pause the carousel.</p></div>
+  <div class="rw"><div class="ring" id="ring">
+    <figure><img src="images/ribs-fries.jpg" alt="Ribs and spicy fries"></figure>
+    <figure><img src="images/platter.jpg" alt="Platter"></figure>
+    <figure><img src="images/burgers.jpg" alt="Smashed burgers and fries"></figure>
+    <figure><img src="images/wraps-wings-box.jpg" alt="Wraps and wings box"></figure>
+    <figure><img src="images/ribs-box.jpg" alt="Ribs box"></figure>
+    <figure><img src="images/ribs-closeup.jpg" alt="Ribs close up"></figure>
+    <figure><img src="images/ribs-salad-box.jpg" alt="Ribs with salad and chips"></figure>
+    <figure><img src="images/ice-cream.jpg" alt="Ice cream treat"></figure>
+  </div></div>
+</section>
+
+<section>
+  <div class="split rv">
+    <div class="tilt"><img id="t1" src="images/menu-poster.jpg" alt="Emajiteni Braai online menu poster"></div>
+    <div>
+      <div class="h" style="text-align:left;margin:0 0 18px"><small>OUR STORY</small><h2>Real fire. <span>Real flavour.</span></h2></div>
+      <p>Emajiteni Braai is all about big flavour at fair prices. Everything is braaied over the fire, basted in our sticky sauce and served with crispy, spiced fries.</p>
+      <p>From a quick R70 wrap to a full 12-wing ribs feast, there’s something for every appetite. Order ahead and your food will be hot and ready.</p>
+      <a class="btn b1" href="https://wa.me/27817175736" target="_blank" rel="noopener">CHAT ON WHATSAPP</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="background:#121212">
+  <div class="h"><small>FIND US</small><h2>Get in <span>Touch</span></h2></div>
+  <div class="cards rv">
+    <div class="c"><em>📍</em><small>LOCATION</small><p>Philippi Village, Cape Town, 7750</p></div>
+    <div class="c"><em>📞</em><small>CALL / WHATSAPP</small><p><a href="tel:+27817175736">081 717 5736</a></p></div>
+    <div class="c"><em>✉️</em><small>EMAIL</small><p><a href="mailto:emajiteni39@gmail.com">emajiteni39@gmail.com</a></p></div>
+    <div class="c"><em>👍</em><small>FACEBOOK</small><p><a href="https://www.facebook.com/profile.php?id=100070451935641" target="_blank" rel="noopener">Emajiten Braais BARA stick</a></p></div>
+  </div>
+  <div class="row" style="justify-content:center;margin-top:44px">
+    <a class="btn b1" target="_blank" rel="noopener" href="https://wa.me/27817175736?text=Hi%20Emajiteni%20Braai%2C%20I%27d%20like%20to%20place%20an%20order.">ORDER ON WHATSAPP</a>
+    <a class="btn b2" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Philippi+Village+Cape+Town+7750">GET DIRECTIONS</a>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> EMAJITENI BRAAI · PHILIPPI, CAPE TOWN</footer>
+<a class="wa" href="https://wa.me/27817175736" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+/* embers */
+const hero=document.getElementById('home');
+for(let i=0;i<26;i++){const e=document.createElement('i');e.className='ember';e.style.left=Math.random()*100+'%';e.style.animationDuration=(5+Math.random()*7)+'s';e.style.animationDelay=(-Math.random()*10)+'s';e.style.width=e.style.height=(3+Math.random()*5)+'px';hero.appendChild(e)}
+/* menu data from the poster */
+const M={
+"Ribs":[["Ribs + Fries",105],["Ribs + Fries + 2 Slices Pizza",130],["Ribs + Fries + Burger",150],["Ribs + Fries + Burger + 3 Wings",170],["Ribs + 6 Wraps + 2 Slices Pizza + Sausage + 2 Wings",185],["Ribs + 5 Wings + Fries",170],["Ribs + 6 Wings + Sausage + Fries",210],["Ribs + 12 Wings + Sausage + Fries",300]],
+"Beef":[["Beef Chops x2 + 4 Wings + Fries",130],["Beef Chops x3 + 6 Wings + Sausage + Fries",220],["Beef Chops x4 + 10 Wings + Sausage + Fries",290],["Beef Chops x6 + 15 Wings + Sausage + Fries",400]],
+"Pork Chops":[["Pork Chops x2 + 3 Wings + Fries",105],["Pork Chops x4 + 5 Wings + Sausage + Fries",225],["Pork Chops x4 + 8 Wings + Sausage + Fries",250]],
+"Burgers":[["Smashed Beef Burger + Fries",75],["Smashed Beef Burger + Fries + Avo + Bacon",90],["Smashed Beef Burger + Fries + 4 Wings",110],["Smashed Beef Burger + Fries + Ribs",150]],
+"Pizza":[["Chicken Mayo Pizza (Single)",150],["Chicken Mayo Pizza (Double)",220],["Cocktail Pizza (Single)",130],["Cocktail Pizza (Large)",190]],
+"Chicken":[["Full Chicken + Fries + Salad",150],["Full Chicken + Fries + 2 Burgers",180],["Full Chicken + Beef Chops x4 + Sausage",270],["Leg Quarter + Fries + Salad",70],["Leg Quarter + Sausage + Fries",90]],
+"Beef Ribs":[["Beef Ribs 500g + Fries",160],["Beef Ribs + 4 Wings + Fries",220],["Beef Ribs + 4 Wings + Sausage + Fries",290]],
+"Wraps":[["Wrap for 1 (Folded)",70],["Wrap for 1 + 1 Piece Pork Chop",90],["Box for 1",75],["Box for 2",150]]
+};
+const tabs=document.getElementById('tabs'),mg=document.getElementById('mg');
+function show(k){
+  [...tabs.children].forEach(b=>b.classList.toggle('on',b.dataset.k===k));
+  mg.innerHTML=M[k].map(x=>{const t=encodeURIComponent(`Hi Emajiteni Braai, I'd like to order: ${x[0]} (R${x[1]})`);
+    return `<div class="mc"><h4>${x[0]}</h4><div><b>R${x[1]}</b><a target="_blank" rel="noopener" href="https://wa.me/27817175736?text=${t}">ORDER</a></div></div>`}).join('');
+  mg.querySelectorAll('.mc').forEach(c=>tilt(c,12));
+}
+Object.keys(M).forEach(k=>{const b=document.createElement('button');b.textContent=k.toUpperCase();b.dataset.k=k;b.onclick=()=>show(k);tabs.appendChild(b)});
+/* tilt helper */
+function tilt(el,k){el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`rotateY(${x*k}deg) rotateX(${-y*k}deg)`});el.addEventListener('mouseleave',()=>el.style.transform='')}
+show('Ribs');tilt(document.getElementById('t1'),14);
+/* 3D ring */
+const figs=[...document.querySelectorAll('#ring figure')],n=figs.length;
+function place(){const w=innerWidth<860?150:220,r=Math.round((w/2)/Math.tan(Math.PI/n))+50,ring=document.getElementById('ring');
+  ring.style.width=w+'px';ring.style.height=(w*1.36)+'px';figs.forEach((f,i)=>f.style.transform=`rotateY(${i*360/n}deg) translateZ(${r}px)`)}
+place();addEventListener('resize',place);
+/* hero parallax */
+const st=document.getElementById('stage'),sk=document.getElementById('stack');
+st.addEventListener('mousemove',e=>{const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;sk.style.transform=`rotateY(${x*18}deg) rotateX(${-y*14}deg)`});
+st.addEventListener('mouseleave',()=>sk.style.transform='');
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('s')),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+                                    </html>
